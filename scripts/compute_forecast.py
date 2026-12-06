@@ -217,7 +217,11 @@ def add_marketing_windows(spike_windows, stability_cls, timing_quantiles=None):
     fallback = MARKETING_BUFFERS[stability_cls]
     for w in spike_windows:
         peak = date.fromisoformat(w["peak_date"])
-        if timing_quantiles and timing_quantiles.get("n", 0) >= MIN_LEDGER_OBS:
+        # peak_ledger.timing_quantiles() returns only {"n": n} until it has
+        # MIN_OBS_FOR_BIAS (8) observations, so check that p05/p95 are there:
+        # with 4-7 observations the keyword keeps the stability-class default.
+        if (timing_quantiles and timing_quantiles.get("n", 0) >= MIN_LEDGER_OBS
+                and "p05" in timing_quantiles and "p95" in timing_quantiles):
             # p05 is the most-early error (usually negative) -> open the window
             # that far BEFORE the predicted peak; p95 is the most-late error ->
             # hold the window open that far AFTER it.
