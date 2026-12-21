@@ -1,12 +1,12 @@
 {
   "keyword": "BCEN certification",
   "app_label": "BCEN",
-  "last_actual_date": "2026-12-06",
-  "recent_baseline": 1.6,
+  "last_actual_date": "2026-12-13",
+  "recent_baseline": 1.8,
   "seasonal_reference": 0.0,
   "yoy_growth_pct": 0.0,
-  "seasonal_stability": -0.038,
-  "seasonal_stability_class": "unstable",
+  "seasonal_stability": 0.3,
+  "seasonal_stability_class": "moderate",
   "forecast_engine": "prophet_linear_f20_v3",
   "timing_bias_correction": {
     "n_observations": 4,
@@ -22,10 +22,6 @@
   "surge_outlook": null,
   "no_signal_reason": "98% of weeks are zero -- series is not forecastable",
   "history": [
-    {
-      "date": "2021-12-12",
-      "value": 0
-    },
     {
       "date": "2021-12-19",
       "value": 0
@@ -368,7 +364,7 @@
     },
     {
       "date": "2023-08-06",
-      "value": 56
+      "value": 0
     },
     {
       "date": "2023-08-13",
@@ -940,7 +936,7 @@
     },
     {
       "date": "2026-05-03",
-      "value": 74
+      "value": 86
     },
     {
       "date": "2026-05-10",
@@ -960,7 +956,7 @@
     },
     {
       "date": "2026-06-07",
-      "value": 51
+      "value": 0
     },
     {
       "date": "2026-06-14",
@@ -1060,24 +1056,23 @@
     },
     {
       "date": "2026-11-29",
-      "value": 5
+      "value": 0
     },
     {
       "date": "2026-12-06",
-      "value": 8
+      "value": 7
+    },
+    {
+      "date": "2026-12-13",
+      "value": 7
     }
   ],
   "active_surge": {
-    "date": "2026-12-13",
+    "date": "2026-12-20",
     "value": 0,
     "note": "Partial current week."
   },
   "anomalies": [
-    {
-      "date": "2023-08-06",
-      "value": 56,
-      "z": 56000000.0
-    },
     {
       "date": "2026-02-08",
       "value": 100,
@@ -1085,389 +1080,384 @@
     },
     {
       "date": "2026-05-03",
-      "value": 74,
-      "z": 2.38
-    },
-    {
-      "date": "2026-06-07",
-      "value": 51,
-      "z": 2.19
-    },
-    {
-      "date": "2026-11-29",
-      "value": 5,
-      "z": 5000000.0
+      "value": 86,
+      "z": 2.81
     },
     {
       "date": "2026-12-06",
-      "value": 8,
-      "z": 5.49
+      "value": 7,
+      "z": 7000000.0
+    },
+    {
+      "date": "2026-12-13",
+      "value": 7,
+      "z": 3.32
     }
   ],
   "forecast": [
     {
-      "date": "2026-12-13",
-      "value": 4.3,
-      "yhat_lower": 0.0,
-      "yhat_upper": 14.4,
-      "interval_width_ratio": 3.349
-    },
-    {
       "date": "2026-12-20",
-      "value": 2.3,
+      "value": 2.1,
       "yhat_lower": 0.0,
-      "yhat_upper": 12.2,
-      "interval_width_ratio": 5.262
+      "yhat_upper": 11.2,
+      "interval_width_ratio": 5.405
     },
     {
       "date": "2026-12-27",
-      "value": 4.4,
+      "value": 3.8,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.2,
-      "interval_width_ratio": 3.426
+      "yhat_upper": 12.9,
+      "interval_width_ratio": 3.439
     },
     {
       "date": "2027-01-03",
-      "value": 3.3,
+      "value": 3.0,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.2,
-      "interval_width_ratio": 4.319
+      "yhat_upper": 12.2,
+      "interval_width_ratio": 4.132
     },
     {
       "date": "2027-01-10",
-      "value": 2.6,
+      "value": 2.1,
       "yhat_lower": 0.0,
-      "yhat_upper": 13.5,
-      "interval_width_ratio": 5.198
+      "yhat_upper": 11.5,
+      "interval_width_ratio": 5.422
     },
     {
       "date": "2027-01-17",
-      "value": 5.6,
+      "value": 5.0,
       "yhat_lower": 0.0,
-      "yhat_upper": 16.4,
-      "interval_width_ratio": 2.922
+      "yhat_upper": 14.6,
+      "interval_width_ratio": 2.9
     },
     {
       "date": "2027-01-24",
-      "value": 0.9,
+      "value": 0.6,
       "yhat_lower": 0.0,
-      "yhat_upper": 10.9,
-      "interval_width_ratio": 12.262
+      "yhat_upper": 10.3,
+      "interval_width_ratio": 18.269
     },
     {
       "date": "2027-01-31",
-      "value": 5.4,
+      "value": 4.7,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.8,
-      "interval_width_ratio": 2.76
+      "yhat_upper": 13.9,
+      "interval_width_ratio": 2.937
     },
     {
       "date": "2027-02-07",
-      "value": 18.3,
-      "yhat_lower": 7.2,
-      "yhat_upper": 29.1,
-      "interval_width_ratio": 1.198
+      "value": 17.8,
+      "yhat_lower": 8.4,
+      "yhat_upper": 27.8,
+      "interval_width_ratio": 1.086
     },
     {
       "date": "2027-02-14",
-      "value": 10.8,
-      "yhat_lower": 0.3,
-      "yhat_upper": 20.5,
-      "interval_width_ratio": 1.86
+      "value": 10.4,
+      "yhat_lower": 0.4,
+      "yhat_upper": 20.3,
+      "interval_width_ratio": 1.911
     },
     {
       "date": "2027-02-21",
-      "value": 0.4,
+      "value": 0.0,
       "yhat_lower": 0.0,
-      "yhat_upper": 11.3,
-      "interval_width_ratio": 32.178
+      "yhat_upper": 9.8,
+      "interval_width_ratio": 1.0
     },
     {
       "date": "2027-02-28",
-      "value": 4.5,
+      "value": 4.2,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.0,
-      "interval_width_ratio": 3.333
+      "yhat_upper": 13.7,
+      "interval_width_ratio": 3.295
     },
     {
       "date": "2027-03-07",
-      "value": 4.4,
+      "value": 3.8,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.4,
-      "interval_width_ratio": 3.242
+      "yhat_upper": 13.6,
+      "interval_width_ratio": 3.556
     },
     {
       "date": "2027-03-14",
-      "value": 2.1,
+      "value": 1.6,
       "yhat_lower": 0.0,
-      "yhat_upper": 12.6,
-      "interval_width_ratio": 5.964
+      "yhat_upper": 12.0,
+      "interval_width_ratio": 7.307
     },
     {
       "date": "2027-03-21",
-      "value": 5.1,
+      "value": 4.6,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.7,
-      "interval_width_ratio": 3.08
+      "yhat_upper": 14.5,
+      "interval_width_ratio": 3.127
     },
     {
       "date": "2027-03-28",
-      "value": 3.2,
+      "value": 2.6,
       "yhat_lower": 0.0,
-      "yhat_upper": 13.1,
-      "interval_width_ratio": 4.049
+      "yhat_upper": 12.4,
+      "interval_width_ratio": 4.824
     },
     {
       "date": "2027-04-04",
-      "value": 2.9,
+      "value": 2.5,
       "yhat_lower": 0.0,
-      "yhat_upper": 13.9,
-      "interval_width_ratio": 4.792
+      "yhat_upper": 12.4,
+      "interval_width_ratio": 4.863
     },
     {
       "date": "2027-04-11",
-      "value": 5.7,
+      "value": 5.1,
       "yhat_lower": 0.0,
-      "yhat_upper": 16.2,
-      "interval_width_ratio": 2.839
+      "yhat_upper": 14.7,
+      "interval_width_ratio": 2.879
     },
     {
       "date": "2027-04-18",
-      "value": 1.3,
+      "value": 0.7,
       "yhat_lower": 0.0,
-      "yhat_upper": 12.6,
-      "interval_width_ratio": 9.527
+      "yhat_upper": 10.2,
+      "interval_width_ratio": 14.019
     },
     {
       "date": "2027-04-25",
-      "value": 5.3,
+      "value": 4.9,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.2,
-      "interval_width_ratio": 2.867
+      "yhat_upper": 14.4,
+      "interval_width_ratio": 2.926
     },
     {
       "date": "2027-05-02",
-      "value": 14.9,
-      "yhat_lower": 4.7,
-      "yhat_upper": 24.6,
-      "interval_width_ratio": 1.333
+      "value": 15.9,
+      "yhat_lower": 6.2,
+      "yhat_upper": 25.6,
+      "interval_width_ratio": 1.225
     },
     {
       "date": "2027-05-09",
-      "value": 8.5,
+      "value": 9.4,
       "yhat_lower": 0.0,
-      "yhat_upper": 19.3,
-      "interval_width_ratio": 2.281
+      "yhat_upper": 18.9,
+      "interval_width_ratio": 2.017
     },
     {
       "date": "2027-05-16",
-      "value": 2.3,
+      "value": 0.5,
       "yhat_lower": 0.0,
-      "yhat_upper": 13.7,
-      "interval_width_ratio": 5.821
+      "yhat_upper": 10.2,
+      "interval_width_ratio": 18.764
     },
     {
       "date": "2027-05-23",
-      "value": 3.6,
+      "value": 4.1,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.3,
-      "interval_width_ratio": 3.958
+      "yhat_upper": 13.6,
+      "interval_width_ratio": 3.319
     },
     {
       "date": "2027-05-30",
-      "value": 4.6,
+      "value": 3.7,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.3,
-      "interval_width_ratio": 3.352
+      "yhat_upper": 12.4,
+      "interval_width_ratio": 3.337
     },
     {
       "date": "2027-06-06",
-      "value": 10.9,
+      "value": 2.3,
       "yhat_lower": 0.0,
-      "yhat_upper": 20.6,
-      "interval_width_ratio": 1.887
+      "yhat_upper": 11.5,
+      "interval_width_ratio": 4.959
     },
     {
       "date": "2027-06-13",
-      "value": 8.3,
+      "value": 4.3,
       "yhat_lower": 0.0,
-      "yhat_upper": 18.2,
-      "interval_width_ratio": 2.188
+      "yhat_upper": 14.0,
+      "interval_width_ratio": 3.279
     },
     {
       "date": "2027-06-20",
-      "value": 1.4,
+      "value": 2.8,
       "yhat_lower": 0.0,
-      "yhat_upper": 11.5,
-      "interval_width_ratio": 8.414
+      "yhat_upper": 12.6,
+      "interval_width_ratio": 4.433
     },
     {
       "date": "2027-06-27",
-      "value": 5.1,
+      "value": 3.3,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.9,
-      "interval_width_ratio": 3.092
+      "yhat_upper": 13.4,
+      "interval_width_ratio": 4.104
     },
     {
       "date": "2027-07-04",
       "value": 3.8,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.8,
-      "interval_width_ratio": 3.922
+      "yhat_upper": 13.6,
+      "interval_width_ratio": 3.524
     },
     {
       "date": "2027-07-11",
-      "value": 3.2,
+      "value": 2.7,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.0,
-      "interval_width_ratio": 4.37
+      "yhat_upper": 12.5,
+      "interval_width_ratio": 4.584
     },
     {
       "date": "2027-07-18",
-      "value": 5.4,
+      "value": 3.8,
       "yhat_lower": 0.0,
-      "yhat_upper": 16.2,
-      "interval_width_ratio": 2.99
+      "yhat_upper": 12.8,
+      "interval_width_ratio": 3.324
     },
     {
       "date": "2027-07-25",
-      "value": 1.6,
+      "value": 3.3,
       "yhat_lower": 0.0,
-      "yhat_upper": 12.2,
-      "interval_width_ratio": 7.391
+      "yhat_upper": 12.3,
+      "interval_width_ratio": 3.76
     },
     {
       "date": "2027-08-01",
-      "value": 8.8,
+      "value": 3.1,
       "yhat_lower": 0.0,
-      "yhat_upper": 19.3,
-      "interval_width_ratio": 2.203
+      "yhat_upper": 13.1,
+      "interval_width_ratio": 4.16
     },
     {
       "date": "2027-08-08",
-      "value": 12.6,
-      "yhat_lower": 1.6,
-      "yhat_upper": 23.4,
-      "interval_width_ratio": 1.721
+      "value": 3.9,
+      "yhat_lower": 0.0,
+      "yhat_upper": 13.2,
+      "interval_width_ratio": 3.385
     },
     {
       "date": "2027-08-15",
-      "value": 3.2,
+      "value": 3.0,
       "yhat_lower": 0.0,
-      "yhat_upper": 13.2,
-      "interval_width_ratio": 4.055
+      "yhat_upper": 13.0,
+      "interval_width_ratio": 4.414
     },
     {
       "date": "2027-08-22",
-      "value": 3.6,
+      "value": 3.7,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.0,
-      "interval_width_ratio": 3.915
+      "yhat_upper": 13.5,
+      "interval_width_ratio": 3.673
     },
     {
       "date": "2027-08-29",
-      "value": 5.0,
+      "value": 3.5,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.8,
-      "interval_width_ratio": 3.162
+      "yhat_upper": 13.1,
+      "interval_width_ratio": 3.717
     },
     {
       "date": "2027-09-05",
-      "value": 3.0,
+      "value": 3.1,
       "yhat_lower": 0.0,
-      "yhat_upper": 13.9,
-      "interval_width_ratio": 4.664
+      "yhat_upper": 13.3,
+      "interval_width_ratio": 4.303
     },
     {
       "date": "2027-09-12",
-      "value": 4.9,
+      "value": 3.9,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.2,
-      "interval_width_ratio": 3.089
+      "yhat_upper": 13.1,
+      "interval_width_ratio": 3.344
     },
     {
       "date": "2027-09-19",
-      "value": 3.7,
+      "value": 3.1,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.2,
-      "interval_width_ratio": 3.853
+      "yhat_upper": 12.5,
+      "interval_width_ratio": 3.992
     },
     {
       "date": "2027-09-26",
-      "value": 3.9,
+      "value": 3.6,
       "yhat_lower": 0.0,
-      "yhat_upper": 13.7,
-      "interval_width_ratio": 3.468
+      "yhat_upper": 13.5,
+      "interval_width_ratio": 3.785
     },
     {
       "date": "2027-10-03",
-      "value": 4.7,
+      "value": 3.7,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.8,
-      "interval_width_ratio": 3.345
+      "yhat_upper": 13.6,
+      "interval_width_ratio": 3.647
     },
     {
       "date": "2027-10-10",
-      "value": 3.4,
+      "value": 3.1,
       "yhat_lower": 0.0,
-      "yhat_upper": 13.7,
-      "interval_width_ratio": 4.089
+      "yhat_upper": 11.8,
+      "interval_width_ratio": 3.85
     },
     {
       "date": "2027-10-17",
-      "value": 4.8,
+      "value": 4.0,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.3,
-      "interval_width_ratio": 3.201
+      "yhat_upper": 13.7,
+      "interval_width_ratio": 3.464
     },
     {
       "date": "2027-10-24",
-      "value": 3.9,
+      "value": 3.3,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.6,
-      "interval_width_ratio": 3.695
+      "yhat_upper": 12.7,
+      "interval_width_ratio": 3.865
     },
     {
       "date": "2027-10-31",
-      "value": 3.9,
+      "value": 3.4,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.0,
-      "interval_width_ratio": 3.603
+      "yhat_upper": 13.4,
+      "interval_width_ratio": 3.875
     },
     {
       "date": "2027-11-07",
-      "value": 4.9,
+      "value": 3.9,
       "yhat_lower": 0.0,
-      "yhat_upper": 14.2,
-      "interval_width_ratio": 2.919
+      "yhat_upper": 13.3,
+      "interval_width_ratio": 3.361
     },
     {
       "date": "2027-11-14",
-      "value": 3.4,
+      "value": 3.0,
       "yhat_lower": 0.0,
-      "yhat_upper": 13.5,
-      "interval_width_ratio": 3.962
+      "yhat_upper": 11.9,
+      "interval_width_ratio": 3.918
     },
     {
       "date": "2027-11-21",
-      "value": 4.7,
+      "value": 4.0,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.0,
-      "interval_width_ratio": 3.186
+      "yhat_upper": 14.1,
+      "interval_width_ratio": 3.567
     },
     {
       "date": "2027-11-28",
-      "value": 5.0,
+      "value": 3.5,
       "yhat_lower": 0.0,
-      "yhat_upper": 15.6,
-      "interval_width_ratio": 3.124
+      "yhat_upper": 12.6,
+      "interval_width_ratio": 3.59
     },
     {
       "date": "2027-12-05",
-      "value": 5.3,
+      "value": 4.3,
       "yhat_lower": 0.0,
-      "yhat_upper": 16.2,
-      "interval_width_ratio": 3.075
+      "yhat_upper": 13.9,
+      "interval_width_ratio": 3.249
+    },
+    {
+      "date": "2027-12-12",
+      "value": 6.0,
+      "yhat_lower": 0.0,
+      "yhat_upper": 16.0,
+      "interval_width_ratio": 2.688
     }
   ],
   "spike_windows": [
@@ -1475,22 +1465,22 @@
       "start": "2027-02-07",
       "end": "2027-02-07",
       "peak_date": "2027-02-07",
-      "peak_value": 18.3,
+      "peak_value": 17.8,
       "imminent": false,
       "amplitude_confidence": "low",
       "timing_confidence": "medium",
-      "peak_prominence": 4.436,
-      "interval_width_ratio": 1.198,
+      "peak_prominence": 4.877,
+      "interval_width_ratio": 1.086,
       "confidence": "medium",
       "peak_date_raw": "2027-02-07",
       "bias_correction_weeks": 0.0,
       "bias_correction_source": "disabled",
       "bias_correction_n": 4,
       "marketing_window": {
-        "start": "2027-01-03",
-        "end": "2027-03-07",
-        "buffer_before_weeks": 5,
-        "buffer_after_weeks": 4,
+        "start": "2027-01-10",
+        "end": "2027-02-28",
+        "buffer_before_weeks": 4,
+        "buffer_after_weeks": 3,
         "buffer_source": "stability_class_default",
         "buffer_n_observations": 0
       }
@@ -1499,46 +1489,46 @@
       "start": "2027-05-02",
       "end": "2027-05-02",
       "peak_date": "2027-05-02",
-      "peak_value": 14.9,
+      "peak_value": 15.9,
       "imminent": false,
       "amplitude_confidence": "low",
       "timing_confidence": "medium",
-      "peak_prominence": 2.898,
-      "interval_width_ratio": 1.333,
+      "peak_prominence": 4.268,
+      "interval_width_ratio": 1.225,
       "confidence": "medium",
       "peak_date_raw": "2027-05-02",
       "bias_correction_weeks": 0.0,
       "bias_correction_source": "disabled",
       "bias_correction_n": 4,
       "marketing_window": {
-        "start": "2027-03-28",
-        "end": "2027-05-30",
-        "buffer_before_weeks": 5,
-        "buffer_after_weeks": 4,
+        "start": "2027-04-04",
+        "end": "2027-05-23",
+        "buffer_before_weeks": 4,
+        "buffer_after_weeks": 3,
         "buffer_source": "stability_class_default",
         "buffer_n_observations": 0
       }
     },
     {
-      "start": "2027-06-06",
-      "end": "2027-06-06",
-      "peak_date": "2027-06-06",
-      "peak_value": 10.9,
+      "start": "2027-06-13",
+      "end": "2027-06-13",
+      "peak_date": "2027-06-13",
+      "peak_value": 4.3,
       "imminent": false,
       "amplitude_confidence": "low",
-      "timing_confidence": "medium",
-      "peak_prominence": 1.97,
-      "interval_width_ratio": 1.887,
-      "confidence": "medium",
-      "peak_date_raw": "2027-06-06",
+      "timing_confidence": "low",
+      "peak_prominence": 0.928,
+      "interval_width_ratio": 3.279,
+      "confidence": "low",
+      "peak_date_raw": "2027-06-13",
       "bias_correction_weeks": 0.0,
       "bias_correction_source": "disabled",
       "bias_correction_n": 4,
       "marketing_window": {
-        "start": "2027-05-02",
+        "start": "2027-05-16",
         "end": "2027-07-04",
-        "buffer_before_weeks": 5,
-        "buffer_after_weeks": 4,
+        "buffer_before_weeks": 4,
+        "buffer_after_weeks": 3,
         "buffer_source": "stability_class_default",
         "buffer_n_observations": 0
       }
@@ -1547,46 +1537,94 @@
       "start": "2027-08-08",
       "end": "2027-08-08",
       "peak_date": "2027-08-08",
-      "peak_value": 12.6,
+      "peak_value": 3.9,
       "imminent": false,
       "amplitude_confidence": "low",
       "timing_confidence": "medium",
-      "peak_prominence": 2.947,
-      "interval_width_ratio": 1.721,
+      "peak_prominence": 1.161,
+      "interval_width_ratio": 3.385,
       "confidence": "medium",
       "peak_date_raw": "2027-08-08",
       "bias_correction_weeks": 0.0,
       "bias_correction_source": "disabled",
       "bias_correction_n": 4,
       "marketing_window": {
-        "start": "2027-07-04",
-        "end": "2027-09-05",
-        "buffer_before_weeks": 5,
-        "buffer_after_weeks": 4,
+        "start": "2027-07-11",
+        "end": "2027-08-29",
+        "buffer_before_weeks": 4,
+        "buffer_after_weeks": 3,
         "buffer_source": "stability_class_default",
         "buffer_n_observations": 0
       }
     },
     {
-      "start": "2027-12-05",
-      "end": "2027-12-05",
-      "peak_date": "2027-12-05",
-      "peak_value": 5.3,
+      "start": "2027-09-12",
+      "end": "2027-09-12",
+      "peak_date": "2027-09-12",
+      "peak_value": 3.9,
       "imminent": false,
       "amplitude_confidence": "low",
-      "timing_confidence": "low",
-      "peak_prominence": 1.233,
-      "interval_width_ratio": 3.075,
-      "confidence": "low",
-      "peak_date_raw": "2027-12-05",
+      "timing_confidence": "medium",
+      "peak_prominence": 1.139,
+      "interval_width_ratio": 3.344,
+      "confidence": "medium",
+      "peak_date_raw": "2027-09-12",
       "bias_correction_weeks": 0.0,
       "bias_correction_source": "disabled",
       "bias_correction_n": 4,
       "marketing_window": {
-        "start": "2027-10-31",
+        "start": "2027-08-15",
+        "end": "2027-10-03",
+        "buffer_before_weeks": 4,
+        "buffer_after_weeks": 3,
+        "buffer_source": "stability_class_default",
+        "buffer_n_observations": 0
+      }
+    },
+    {
+      "start": "2027-10-17",
+      "end": "2027-10-17",
+      "peak_date": "2027-10-17",
+      "peak_value": 4.0,
+      "imminent": false,
+      "amplitude_confidence": "low",
+      "timing_confidence": "medium",
+      "peak_prominence": 1.154,
+      "interval_width_ratio": 3.464,
+      "confidence": "medium",
+      "peak_date_raw": "2027-10-17",
+      "bias_correction_weeks": 0.0,
+      "bias_correction_source": "disabled",
+      "bias_correction_n": 4,
+      "marketing_window": {
+        "start": "2027-09-19",
+        "end": "2027-11-07",
+        "buffer_before_weeks": 4,
+        "buffer_after_weeks": 3,
+        "buffer_source": "stability_class_default",
+        "buffer_n_observations": 0
+      }
+    },
+    {
+      "start": "2027-12-12",
+      "end": "2027-12-12",
+      "peak_date": "2027-12-12",
+      "peak_value": 6.0,
+      "imminent": false,
+      "amplitude_confidence": "low",
+      "timing_confidence": "medium",
+      "peak_prominence": 1.629,
+      "interval_width_ratio": 2.688,
+      "confidence": "medium",
+      "peak_date_raw": "2027-12-12",
+      "bias_correction_weeks": 0.0,
+      "bias_correction_source": "disabled",
+      "bias_correction_n": 4,
+      "marketing_window": {
+        "start": "2027-11-14",
         "end": "2028-01-02",
-        "buffer_before_weeks": 5,
-        "buffer_after_weeks": 4,
+        "buffer_before_weeks": 4,
+        "buffer_after_weeks": 3,
         "buffer_source": "stability_class_default",
         "buffer_n_observations": 0
       }
