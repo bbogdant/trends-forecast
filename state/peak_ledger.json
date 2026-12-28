@@ -3984,14 +3984,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-10-18",
       "keyword": "ASVAB test",
       "lead_weeks": 10.0,
       "made_on": "2026-08-30",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 83.3,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": 3.0,
       "timing_confidence": "medium"
     },
     {
@@ -4077,14 +4078,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-10-11",
       "keyword": "CSCS certification",
       "lead_weeks": 10.0,
       "made_on": "2026-08-30",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 69.5,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": 4.0,
       "timing_confidence": "low"
     },
     {
@@ -4350,14 +4352,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-10-18",
       "keyword": "ASVAB test",
       "lead_weeks": 9.0,
       "made_on": "2026-09-06",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 82.4,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": 3.0,
       "timing_confidence": "medium"
     },
     {
@@ -4558,9 +4561,10 @@
       "keyword": "aswb exam",
       "lead_weeks": 8.0,
       "made_on": "2026-09-13",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 74.8,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "low"
     },
@@ -4657,14 +4661,15 @@
       "timing_confidence": "low"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-10-11",
       "keyword": "BCEN certification",
       "lead_weeks": 8.0,
       "made_on": "2026-09-13",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 10.1,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": 4.0,
       "timing_confidence": "medium"
     },
     {
@@ -4695,9 +4700,10 @@
       "keyword": "PMP exam",
       "lead_weeks": 8.0,
       "made_on": "2026-09-13",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 67.0,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "low"
     },
@@ -4713,14 +4719,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-10-18",
       "keyword": "ASVAB test",
       "lead_weeks": 8.0,
       "made_on": "2026-09-13",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 84.7,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": 3.0,
       "timing_confidence": "medium"
     },
     {
@@ -5001,9 +5008,10 @@
       "keyword": "AAPC CPC",
       "lead_weeks": 7.0,
       "made_on": "2026-09-20",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 80.0,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "low"
     },
@@ -5064,14 +5072,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-10-18",
       "keyword": "ASVAB test",
       "lead_weeks": 7.0,
       "made_on": "2026-09-20",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 85.3,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": 3.0,
       "timing_confidence": "medium"
     },
     {
@@ -5261,9 +5270,10 @@
       "keyword": "aswb exam",
       "lead_weeks": 6.0,
       "made_on": "2026-09-27",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 75.8,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "low"
     },
@@ -5350,9 +5360,10 @@
       "keyword": "AAPC CPC",
       "lead_weeks": 6.0,
       "made_on": "2026-09-27",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 78.1,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "low"
     },
@@ -5413,14 +5424,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-10-18",
       "keyword": "ASVAB test",
       "lead_weeks": 6.0,
       "made_on": "2026-09-27",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 84.6,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": 3.0,
       "timing_confidence": "medium"
     },
     {
@@ -5440,9 +5452,10 @@
       "keyword": "Cosmetology exam",
       "lead_weeks": 6.0,
       "made_on": "2026-09-27",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 69.9,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "medium"
     },
@@ -5715,14 +5728,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-11-15",
       "keyword": "CCRN exam",
       "lead_weeks": 5.0,
       "made_on": "2026-10-04",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 76.1,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": -1.0,
       "timing_confidence": "low"
     },
     {
@@ -5748,14 +5762,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-11-15",
       "keyword": "ASVAB test",
       "lead_weeks": 5.0,
       "made_on": "2026-10-04",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 84.9,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": -1.0,
       "timing_confidence": "medium"
     },
     {
@@ -5775,9 +5790,10 @@
       "keyword": "Cosmetology exam",
       "lead_weeks": 5.0,
       "made_on": "2026-10-04",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 71.1,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "medium"
     },
@@ -6048,14 +6064,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-11-15",
       "keyword": "CCRN exam",
       "lead_weeks": 4.0,
       "made_on": "2026-10-11",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 71.9,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": -1.0,
       "timing_confidence": "medium"
     },
     {
@@ -6081,14 +6098,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-11-15",
       "keyword": "ASVAB test",
       "lead_weeks": 4.0,
       "made_on": "2026-10-11",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 84.0,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": -1.0,
       "timing_confidence": "medium"
     },
     {
@@ -6108,9 +6126,10 @@
       "keyword": "Cosmetology exam",
       "lead_weeks": 4.0,
       "made_on": "2026-10-11",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 71.6,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "medium"
     },
@@ -6381,14 +6400,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-11-15",
       "keyword": "CCRN exam",
       "lead_weeks": 3.0,
       "made_on": "2026-10-18",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 83.5,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": -1.0,
       "timing_confidence": "low"
     },
     {
@@ -6414,14 +6434,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-11-15",
       "keyword": "ASVAB test",
       "lead_weeks": 3.0,
       "made_on": "2026-10-18",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 84.6,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": -1.0,
       "timing_confidence": "medium"
     },
     {
@@ -6585,9 +6606,10 @@
       "keyword": "Plumber exam",
       "lead_weeks": 3.0,
       "made_on": "2026-10-18",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 77.9,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "low"
     },
@@ -6607,9 +6629,10 @@
       "keyword": "aswb exam",
       "lead_weeks": 2.0,
       "made_on": "2026-10-25",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 74.9,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "medium"
     },
@@ -6714,14 +6737,15 @@
       "timing_confidence": "low"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-11-15",
       "keyword": "CCRN exam",
       "lead_weeks": 2.0,
       "made_on": "2026-10-25",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 80.6,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": -1.0,
       "timing_confidence": "low"
     },
     {
@@ -6747,14 +6771,15 @@
       "timing_confidence": "medium"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-11-15",
       "keyword": "ASVAB test",
       "lead_weeks": 2.0,
       "made_on": "2026-10-25",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 85.7,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": -1.0,
       "timing_confidence": "high"
     },
     {
@@ -7034,14 +7059,15 @@
       "timing_confidence": "low"
     },
     {
-      "actual_peak_date": null,
+      "actual_peak_date": "2026-12-13",
       "keyword": "BCEN certification",
       "lead_weeks": 1.0,
       "made_on": "2026-11-01",
+      "outcome": "matched",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 4.5,
-      "resolved_on": null,
-      "signed_error_weeks": null,
+      "resolved_on": "2026-12-28",
+      "signed_error_weeks": -5.0,
       "timing_confidence": "low"
     },
     {
@@ -7049,9 +7075,10 @@
       "keyword": "CCRN exam",
       "lead_weeks": 1.0,
       "made_on": "2026-11-01",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 67.4,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "low"
     },
@@ -7082,9 +7109,10 @@
       "keyword": "ASVAB test",
       "lead_weeks": 1.0,
       "made_on": "2026-11-01",
+      "outcome": "no_peak_occurred",
       "predicted_peak_date": "2026-11-08",
       "predicted_peak_value": 85.6,
-      "resolved_on": null,
+      "resolved_on": "2026-12-28",
       "signed_error_weeks": null,
       "timing_confidence": "high"
     },
@@ -8811,6 +8839,292 @@
       "made_on": "2026-12-13",
       "predicted_peak_date": "2027-02-28",
       "predicted_peak_value": 79.2,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "teas test",
+      "lead_weeks": 3.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-10",
+      "predicted_peak_value": 86.8,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "aswb exam",
+      "lead_weeks": 10.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-02-28",
+      "predicted_peak_value": 77.3,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "low"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "ancc certification",
+      "lead_weeks": 11.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-03-07",
+      "predicted_peak_value": 86.6,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "cna test",
+      "lead_weeks": 20.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-05-09",
+      "predicted_peak_value": 92.5,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "hesi exam",
+      "lead_weeks": 3.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-10",
+      "predicted_peak_value": 82.7,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "pharmacy tech certification",
+      "lead_weeks": 5.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-24",
+      "predicted_peak_value": 83.7,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "low"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "nclex exam",
+      "lead_weeks": 5.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-24",
+      "predicted_peak_value": 77.9,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "servsafe exam",
+      "lead_weeks": 3.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-10",
+      "predicted_peak_value": 61.8,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "low"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "BCEN certification",
+      "lead_weeks": 7.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-02-07",
+      "predicted_peak_value": 19.1,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "CCRN exam",
+      "lead_weeks": 5.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-24",
+      "predicted_peak_value": 70.9,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "low"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "GED test",
+      "lead_weeks": 3.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-10",
+      "predicted_peak_value": 93.1,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "ASVAB test",
+      "lead_weeks": 3.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-10",
+      "predicted_peak_value": 80.0,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "LSAT test",
+      "lead_weeks": 2.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-03",
+      "predicted_peak_value": 66.2,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "high"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "Cosmetology exam",
+      "lead_weeks": 3.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-10",
+      "predicted_peak_value": 73.3,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "Firefighter test",
+      "lead_weeks": 11.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-03-07",
+      "predicted_peak_value": 89.9,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "low"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "SAT prep",
+      "lead_weeks": 5.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-24",
+      "predicted_peak_value": 53.8,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "Personal trainer certification",
+      "lead_weeks": 9.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-02-21",
+      "predicted_peak_value": 36.1,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "ACT test",
+      "lead_weeks": 10.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-02-28",
+      "predicted_peak_value": 78.6,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "CSCS certification",
+      "lead_weeks": 6.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-31",
+      "predicted_peak_value": 92.3,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "Journeyman electrician test",
+      "lead_weeks": 9.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-02-21",
+      "predicted_peak_value": 82.4,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "low"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "NCE exam",
+      "lead_weeks": 21.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-05-16",
+      "predicted_peak_value": 80.3,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "MBLEX exam",
+      "lead_weeks": 2.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-03",
+      "predicted_peak_value": 37.5,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "NREMT paramedic",
+      "lead_weeks": 2.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-01-03",
+      "predicted_peak_value": 79.9,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "low"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "SHRM certification",
+      "lead_weeks": 8.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-02-14",
+      "predicted_peak_value": 63.3,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "high"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "HiSET test",
+      "lead_weeks": 11.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-03-07",
+      "predicted_peak_value": 67.5,
+      "resolved_on": null,
+      "signed_error_weeks": null,
+      "timing_confidence": "medium"
+    },
+    {
+      "actual_peak_date": null,
+      "keyword": "Plumber exam",
+      "lead_weeks": 10.0,
+      "made_on": "2026-12-20",
+      "predicted_peak_date": "2027-02-28",
+      "predicted_peak_value": 84.8,
       "resolved_on": null,
       "signed_error_weeks": null,
       "timing_confidence": "medium"
